@@ -1111,6 +1111,650 @@ incapable	:	[형] ~할 수 없는, 무능한
 pristine	:	[형] 원래 상태의, 아주 깨끗한, 오염되지 않은
 
 
+[net_1: 동의어 테스트 / 반의어 테스트]
+accumulate, amass, build up, pile up : [동] 쌓이다, 축적하다
+<=>
+dissipate, disperse, scatter, squander : [동] 흩어지다, 흩뿌리다, 낭비하다
+
+address, tackle, handle, deal with : [동] (문제를) 다루다, 처리하다
+<=>
+neglect, disregard, overlook, ignore : [동] 방치하다, 무시하다, 간과하다
+
+align, match, correspond, harmonize : [동] 일치시키다, 부합하다, 조화를 이루다
+<=>
+contradict, conflict, clash, diverge : [동] 모순되다, 상충하다, 어긋나다
+
+alter, modify, change, transform : [동] 바꾸다, 변경하다, 변형하다
+<=>
+preserve, maintain, retain, sustain : [동] 보존하다, 유지하다
+
+appreciate, value, cherish, treasure : [동] 진가를 알다, 소중히 여기다
+
+arise, occur, happen, emerge : [동] 발생하다, 생기다, 나타나다
+<=>
+vanish, disappear, cease, die out : [동] 사라지다, 소멸하다, 그치다
+
+associate, link, connect, correlate : [동] 연관시키다, 연결하다
+<=>
+isolate, separate, detach, disconnect : [동] 분리하다, 고립시키다
+
+assume, presume, suppose, surmise : [동] 가정하다, 추정하다, 추측하다
+<=>
+verify, substantiate, prove, confirm : [동] 입증하다, 확인하다, 검증하다
+
+buffer, cushion, shield, protect : [동] 완충하다, 보호하다
+<=>
+harm, damage, impair, injure : [동] 해를 끼치다, 손상시키다
+
+cause, give rise to, trigger, bring about : [동] 초래하다, 야기하다, 일으키다
+
+challenge, dispute, question, contest : [동] 이의를 제기하다, 반박하다
+
+comprehend, grasp, fathom, understand : [동] 이해하다, 파악하다
+
+compute, calculate, figure out, reckon : [동] 계산하다, 산출하다
+
+contemplate, deliberate, ponder, reflect on : [동] 숙고하다, 곰곰이 생각하다
+
+construe, interpret, decipher, decode : [동] 해석하다, 이해하다
+
+contain, include, incorporate, comprise : [동] 포함하다, 함유하다
+
+continue, persist, endure, carry on : [동] 계속하다, 지속하다
+<=>
+discontinue, halt, terminate, stop : [동] 중단하다, 끝내다
+
+control, regulate, govern, restrain : [동] 통제하다, 규제하다, 억제하다
+
+correct, rectify, remedy, amend : [동] 바로잡다, 수정하다
+
+dedicate, devote, commit, pledge : [동] 바치다, 헌신하다, 전념하다
+
+deem, regard, consider, view : [동] 여기다, 간주하다
+
+deliver, transmit, convey, transfer : [동] 전달하다, 전송하다
+
+deplete, exhaust, drain, use up : [동] 고갈시키다, 소모하다
+<=>
+replenish, restore, refill, renew : [동] 보충하다, 회복하다, 복구하다
+
+depress, dishearten, demoralize, discourage : [동] 우울하게 만들다, 낙담시키다
+
+deserve, merit, warrant, earn : [동] ~할 자격이 있다, ~을 받을 만하다
+
+destroy, devastate, demolish, ruin : [동] 파괴하다, 황폐화하다
+
+detect, discern, identify, spot : [동] 발견하다, 탐지하다, 식별하다
+
+differ, diverge, deviate, vary : [동] 다르다, 갈라지다, 벗어나다
+
+diminish, dwindle, wane, decrease : [동] 줄어들다, 감소하다
+<=>
+increase, escalate, grow, rise : [동] 증가하다, 늘어나다
+
+discover, uncover, unearth, find out : [동] 발견하다, 밝혀내다
+<=>
+conceal, hide, mask, obscure : [동] 숨기다, 감추다
+
+disrupt, impede, interfere with, hinder : [동] 방해하다, 중단시키다, 저해하다
+<=>
+facilitate, foster, promote, expedite : [동] 촉진하다, 조장하다, 용이하게 하다
+
+distribute, allocate, dispense, hand out : [동] 배포하다, 분배하다
+
+draw on, utilize, use, make use of : [동] 이용하다, 활용하다
+
+embody, represent, personify, exemplify : [동] 구현하다, 나타내다, 대표하다
+
+embrace, accept, adopt, welcome : [동] 받아들이다, 포용하다
+<=>
+reject, refuse, spurn, turn down : [동] 거부하다, 거절하다
+
+emit, release, discharge, give off : [동] 방출하다, 내뿜다
+<=>
+absorb, take in, soak up, retain : [동] 흡수하다, 빨아들이다
+
+emphasize, highlight, stress, underscore : [동] 강조하다, 부각하다
+
+empower, authorize, entitle, enable : [동] 권한을 주다, 가능하게 하다
+
+encounter, confront, face, come across : [동] 마주치다, 직면하다
+
+ensure, guarantee, secure, assure : [동] 보장하다, 확보하다
+
+eradicate, eliminate, abolish, wipe out : [동] 근절하다, 제거하다, 없애다
+
+estimate, approximate, gauge, assess : [동] 추정하다, 가늠하다, 평가하다
+
+evolve, develop, progress, advance : [동] 진화하다, 발전하다, 진보하다
+
+exaggerate, overstate, magnify, overemphasize : [동] 과장하다, 부풀리다
+<=>
+understate, downplay, minimize, play down : [동] 축소해서 말하다, 경시하다
+
+flourish, thrive, prosper, boom : [동] 번성하다, 번영하다, 잘 자라다
+<=>
+decline, deteriorate, stagnate, wither : [동] 쇠퇴하다, 악화되다, 침체되다
+
+forbid, prohibit, ban, outlaw : [동] 금지하다
+<=>
+permit, allow, authorize, sanction : [동] 허용하다, 허락하다
+
+force, compel, coerce, oblige : [동] 강요하다, 억지로 ~하게 하다
+
+forgo, relinquish, give up, abandon : [동] 포기하다, 단념하다
+
+fulfill, accomplish, execute, carry out : [동] 수행하다, 이행하다
+
+imply, suggest, hint, intimate : [동] 암시하다, 시사하다
+
+improve, enhance, refine, upgrade : [동] 개선하다, 향상시키다
+<=>
+worsen, aggravate, exacerbate, impair : [동] 악화시키다, 손상시키다
+
+infect, contaminate, taint, pollute : [동] 감염시키다, 오염시키다
+
+inform, notify, apprise, brief : [동] 알려 주다, 통지하다
+
+involve, entail, require, necessitate : [동] 수반하다, 필요로 하다
+
+justify, validate, vindicate, rationalize : [동] 정당화하다, 합리화하다
+
+keep in check, restrain, curb, suppress : [동] 억제하다, 억누르다
+
+lay down, establish, institute, stipulate : [동] 제정하다, 규정하다
+
+lighten, alleviate, mitigate, ease : [동] 가볍게 하다, 완화하다, 경감하다
+
+mediate, arbitrate, reconcile, negotiate : [동] 중재하다, 조정하다
+
+multiply, proliferate, reproduce, breed : [동] 증식하다, 번식하다
+
+nurture, cultivate, foster, raise : [동] 양육하다, 육성하다
+
+offset, counterbalance, compensate for, neutralize : [동] 상쇄하다, 보완하다
+
+originate, stem, derive, spring : [동] 유래하다, 비롯되다
+
+outcompete, surpass, outdo, outstrip : [동] 경쟁에서 이기다, 능가하다
+
+outnumber, exceed, surpass, top : [동] ~보다 수가 더 많다, 초과하다
+
+overcome, surmount, conquer, get over : [동] 극복하다, 이겨내다
+
+overlap, coincide, intersect, concur : [동] 겹치다, 중복되다
+
+overpower, overwhelm, subdue, defeat : [동] 압도하다, 제압하다
+
+penetrate, pierce, infiltrate, permeate : [동] 침투하다, 뚫고 들어가다
+
+populate, inhabit, reside in, dwell in : [동] 거주하다, 서식하다
+
+prevent, preclude, avert, deter : [동] 막다, 예방하다, 방지하다
+
+recognize, acknowledge, admit, concede : [동] 인정하다, 시인하다
+<=>
+deny, refute, repudiate, disavow : [동] 부인하다, 반박하다
+
+reconsider, re-evaluate, reexamine, reassess : [동] 재고하다, 재평가하다, 재검토하다
+
+relocate, move, migrate, transfer : [동] 이주하다, 이전하다
+
+reorganize, restructure, reshuffle, rearrange : [동] 재편성하다, 재조직하다
+
+repay, reimburse, refund, pay back : [동] 갚다, 상환하다
+
+repeat, reiterate, duplicate, replicate : [동] 반복하다, 되풀이하다
+
+replace, substitute, supersede, supplant : [동] 대체하다, 대신하다
+
+ripple, spread, diffuse, propagate : [동] 퍼져 나가다, 확산하다
+
+step in, intervene, intercede, meddle : [동] 개입하다, 끼어들다
+
+support, advocate, uphold, champion : [동] 지지하다, 옹호하다
+<=>
+oppose, resist, combat, defy : [동] 반대하다, 저항하다, 맞서다
+
+surrender, yield, capitulate, succumb : [동] 굴복하다, 항복하다
+
+transcend, surpass, exceed, go beyond : [동] 초월하다, 넘어서다
+
+undermine, erode, weaken, subvert : [동] 약화시키다, 훼손하다, 침식하다
+<=>
+reinforce, strengthen, bolster, fortify : [동] 강화하다, 보강하다
+
+unmask, expose, disclose, reveal : [동] 폭로하다, 드러내다
+
+abundant, plentiful, ample, copious : [형] 풍부한, 많은
+<=>
+scarce, deficient, insufficient, lacking : [형] 부족한, 결핍된
+
+accustomed to, familiar with, used to, habituated to : [형] ~에 익숙한
+
+adequate, sufficient, enough, satisfactory : [형] 적절한, 충분한
+<=>
+inadequate, deficient, insufficient, scant : [형] 불충분한, 부적절한
+
+adverse, detrimental, harmful, unfavorable : [형] 부정적인, 해로운, 불리한
+<=>
+beneficial, advantageous, favorable, helpful : [형] 유익한, 유리한, 도움이 되는
+
+apparent, evident, obvious, clear : [형] 명백한, 뚜렷한
+<=>
+obscure, ambiguous, vague, unclear : [형] 모호한, 불분명한
+
+applicable, relevant, pertinent, germane : [형] 적용 가능한, 관련된, 적절한
+<=>
+irrelevant, inapplicable, unrelated, extraneous : [형] 무관한, 적용할 수 없는
+
+appropriate, fitting, proper, suitable : [형] 적절한, 알맞은
+<=>
+inappropriate, improper, unsuitable, unfit : [형] 부적절한, 부적합한
+
+available, accessible, obtainable, attainable : [형] 이용 가능한, 접근할 수 있는
+<=>
+unavailable, inaccessible, unobtainable, out of reach : [형] 이용할 수 없는, 접근할 수 없는
+
+capable, competent, proficient, adept : [형] 유능한, 능숙한
+<=>
+incapable, incompetent, inept, unqualified : [형] 무능한, ~할 수 없는
+
+chronic, persistent, prolonged, longstanding : [형] 만성의, 지속적인
+
+complex, intricate, complicated, elaborate : [형] 복잡한, 정교한
+<=>
+simple, straightforward, uncomplicated, elementary : [형] 단순한, 간단한
+
+consistent, coherent, uniform, steady : [형] 일관된, 한결같은
+<=>
+inconsistent, erratic, contradictory, variable : [형] 일관성 없는, 변덕스러운
+
+constructive, productive, helpful, useful : [형] 건설적인, 생산적인
+<=>
+unproductive, destructive, futile, useless : [형] 비생산적인, 파괴적인
+
+contemplative, meditative, reflective, pensive : [형] 사색하는, 명상적인
+
+controversial, debatable, disputed, contentious : [형] 논란의 여지가 있는, 논쟁적인
+
+countless, innumerable, myriad, untold : [형] 무수한, 셀 수 없이 많은
+
+crucial, critical, vital, indispensable : [형] 결정적인, 필수적인, 매우 중요한
+<=>
+trivial, marginal, negligible, unimportant : [형] 사소한, 미미한, 중요하지 않은
+
+deadly, fatal, lethal, mortal : [형] 치명적인, 죽음을 초래하는
+
+decisive, conclusive, definitive, final : [형] 결정적인, 확정적인
+
+deliberate, intentional, planned, premeditated : [형] 의도적인, 계획적인
+<=>
+accidental, unintentional, unplanned, inadvertent : [형] 우발적인, 의도치 않은
+
+dense, compact, crowded, thick : [형] 밀집한, 빽빽한
+<=>
+sparse, scattered, dispersed, thin : [형] 드문드문한, 흩어진
+
+dependent, reliant, contingent, conditional : [형] 의존하는, ~에 달려 있는
+<=>
+independent, autonomous, self-reliant, self-sufficient : [형] 독립적인, 자율적인
+
+distinct, separate, discrete, different : [형] 뚜렷이 다른, 별개의
+
+diverse, varied, manifold, assorted : [형] 다양한, 여러 가지의
+<=>
+uniform, homogeneous, identical, same : [형] 획일적인, 동일한
+
+dominant, prevailing, predominant, primary : [형] 지배적인, 우세한
+
+enormous, massive, immense, colossal : [형] 막대한, 엄청난, 대규모의
+<=>
+tiny, minute, minuscule, microscopic : [형] 아주 작은, 극소의
+
+excessive, exorbitant, extreme, immoderate : [형] 과도한, 지나친
+<=>
+moderate, reasonable, restrained, temperate : [형] 적당한, 절제된
+
+exclusive, sole, restricted, limited : [형] 배타적인, 독점적인
+<=>
+inclusive, comprehensive, open, all-embracing : [형] 포용적인, 포괄적인
+
+explicit, clear, unambiguous, unequivocal : [형] 명시적인, 분명한
+<=>
+implicit, implied, tacit, unspoken : [형] 암묵적인, 내포된
+
+flexible, adaptable, pliable, versatile : [형] 유연한, 적응할 수 있는
+<=>
+rigid, inflexible, unyielding, stiff : [형] 엄격한, 경직된, 융통성 없는
+
+harmonious, amicable, compatible, peaceful : [형] 조화로운, 화목한
+
+hazardous, dangerous, perilous, risky : [형] 위험한
+
+hostile, antagonistic, unfriendly, adverse : [형] 적대적인, 비우호적인
+<=>
+friendly, hospitable, welcoming, amicable : [형] 우호적인, 친절한
+
+immune, resistant, impervious, invulnerable : [형] 면역이 된, 저항력이 있는, 영향받지 않는
+<=>
+vulnerable, susceptible, defenseless, exposed : [형] 취약한, 민감한, 노출된
+
+impartial, unbiased, objective, neutral : [형] 공정한, 편견 없는, 객관적인
+<=>
+biased, prejudiced, partial, one-sided : [형] 편향된, 편파적인
+
+impractical, unrealistic, unfeasible, unworkable : [형] 비현실적인, 비실용적인
+<=>
+practical, realistic, viable, feasible : [형] 실용적인, 현실적인, 실행 가능한
+
+indefinite, vague, undetermined, unclear : [형] 불명확한, 무기한의
+
+indirect, circuitous, roundabout, oblique : [형] 간접적인, 우회적인
+<=>
+direct, straightforward, immediate, straight : [형] 직접적인, 곧장 가는
+
+inevitable, unavoidable, inescapable, certain : [형] 피할 수 없는, 불가피한
+<=>
+avoidable, preventable, evadable, avertable : [형] 피할 수 있는, 예방 가능한
+
+infectious, contagious, communicable, transmissible : [형] 전염성의, 감염성의
+
+infinite, limitless, boundless, endless : [형] 무한한, 끝없는
+<=>
+finite, limited, bounded, restricted : [형] 유한한, 제한된
+
+influential, powerful, authoritative, impactful : [형] 영향력 있는, 유력한
+
+innate, inborn, inherent, intrinsic : [형] 타고난, 선천적인, 내재된
+<=>
+acquired, learned, extrinsic, external : [형] 습득된, 후천적인, 외적인
+
+instructive, educational, informative, enlightening : [형] 유익한, 교훈적인
+
+meaningful, significant, worthwhile, important : [형] 의미 있는, 가치 있는, 중요한
+<=>
+meaningless, unworthy, worthless, pointless : [형] 무의미한, 가치가 없는
+
+notable, remarkable, noteworthy, outstanding : [형] 주목할 만한, 두드러진
+
+obedient, compliant, submissive, docile : [형] 순종적인, 말을 잘 듣는
+<=>
+rebellious, defiant, disobedient, unruly : [형] 반항적인, 불복종하는
+
+ongoing, continuous, continuing, underway : [형] 계속 진행 중인
+
+overpowering, overwhelming, irresistible, crushing : [형] 압도적인, 억누를 수 없는
+
+parallel, analogous, comparable, similar : [형] 유사한, 평행한
+
+passive, inactive, submissive, inert : [형] 수동적인, 소극적인
+
+plausible, credible, believable, reasonable : [형] 그럴듯한, 타당한
+
+previous, prior, preceding, former : [형] 이전의, 사전의
+<=>
+subsequent, following, succeeding, later : [형] 그 후의, 차후의
+
+pristine, unspoiled, immaculate, untouched : [형] 원래 상태의, 오염되지 않은, 아주 깨끗한
+
+profound, deep, insightful, philosophical : [형] 심오한, 깊은
+<=>
+superficial, shallow, cursory, surface : [형] 피상적인, 얕은
+
+representative, typical, emblematic, symbolic : [형] 대표적인, 상징하는
+
+resilient, tough, adaptable, flexible : [형] 회복력 있는, 탄력 있는
+
+responsible for, accountable for, liable for, in charge of : [형] ~에 책임이 있는
+
+responsive, receptive, reactive, attentive : [형] 반응하는, 호응하는
+
+substantial, concrete, tangible, solid : [형] 실질적인, 구체적인
+
+successive, consecutive, sequential, following : [형] 연속적인, 잇따른
+
+sustainable, viable, maintainable, enduring : [형] 지속 가능한
+<=>
+unsustainable, unviable, ruinous, destructive : [형] 지속 불가능한
+
+transformative, revolutionary, groundbreaking, radical : [형] 혁신적인, 변화를 가져오는
+
+uncontrollable, unrestrained, unchecked, rampant : [형] 통제할 수 없는, 억제되지 않은
+
+underprivileged, disadvantaged, deprived, impoverished : [형] 혜택받지 못한, 소외된
+<=>
+privileged, advantaged, affluent, favored : [형] 특권을 누리는, 유복한
+
+unforeseen, unexpected, unanticipated, sudden : [형] 예상치 못한, 뜻밖의
+
+unpredictable, erratic, volatile, changeable : [형] 예측할 수 없는, 변덕스러운
+<=>
+predictable, foreseeable, steady, consistent : [형] 예측 가능한, 안정적인
+
+unsolvable, insoluble, insurmountable, impossible : [형] 해결할 수 없는
+
+vigorous, energetic, dynamic, active : [형] 활발한, 왕성한
+
+wasteful, extravagant, prodigal, uneconomical : [형] 낭비하는, 사치스러운
+<=>
+thrifty, frugal, economical, saving : [형] 검소한, 절약하는
+
+abundance, plenty, profusion, wealth : [명] 풍부함, 풍요
+<=>
+scarcity, shortage, deficiency, lack : [명] 희소성, 부족, 결핍
+
+adaptation, adjustment, modification, acclimation : [명] 적응, 순응
+
+adversity, hardship, misfortune, difficulty : [명] 역경, 고난, 어려움
+
+ancestor, forefather, predecessor, forebear : [명] 조상, 선조
+<=>
+descendant, offspring, successor, heir : [명] 후손, 자손
+
+aspect, facet, dimension, feature : [명] 측면, 일면, 차원
+
+assertion, claim, statement, declaration : [명] 주장, 진술
+
+assumption, presumption, hypothesis, premise : [명] 가정, 추정, 전제
+
+attitude, stance, outlook, viewpoint : [명] 태도, 관점, 시각
+
+autonomy, independence, self-determination, freedom : [명] 자율성, 독립
+<=>
+dependence, reliance, subordination, subjection : [명] 의존, 종속
+
+avenue, means, method, way : [명] 방법, 수단, 경로
+
+awareness, consciousness, perception, recognition : [명] 인식, 자각, 지각
+
+barrier, obstacle, hurdle, impediment : [명] 장벽, 장애물, 방해물
+
+benchmark, criterion, standard, yardstick : [명] 기준, 척도, 표준
+
+bias, prejudice, partiality, preconception : [명] 편향, 편견
+
+boredom, tedium, monotony, dullness : [명] 지루함, 따분함
+
+breeding ground, hotbed, cradle, nursery : [명] 온상, 번식지
+
+burden, load, strain, weight : [명] 부담, 짐, 압박
+
+characteristic, trait, quality, feature : [명] 특징, 특성
+
+conscience, morality, scruples, ethics : [명] 양심, 도덕심
+
+consequence, outcome, effect, result : [명] 결과, 영향
+
+consideration, contemplation, reflection, deliberation : [명] 고려, 숙고, 성찰
+
+construal, interpretation, reading, understanding : [명] 해석, 이해
+
+consumption, expenditure, depletion, use : [명] 소비, 소모
+
+core, essence, heart, center : [명] 핵심, 본질, 중심
+
+credibility, reliability, trustworthiness, legitimacy : [명] 신뢰성, 신빙성, 정당성
+
+decline, decrease, reduction, downturn : [명] 쇠퇴, 감소
+<=>
+growth, increase, surge, expansion : [명] 성장, 증가, 급증, 확대
+
+disappearance, vanishing, extinction, loss : [명] 사라짐, 소멸, 멸종
+<=>
+emergence, appearance, advent, arrival : [명] 출현, 대두
+
+diversity, variety, multiplicity, range : [명] 다양성
+
+dominance, supremacy, ascendancy, control : [명] 우세, 지배
+
+echo, reverberation, resonance, reflection : [명] 메아리, 반향
+
+elimination, eradication, removal, abolition : [명] 제거, 근절, 폐지
+
+equality, parity, fairness, sameness : [명] 평등, 동등
+<=>
+inequality, disparity, inequity, imbalance : [명] 불평등, 격차
+
+hierarchy, ranking, pecking order, order : [명] 위계, 계층 구조
+
+hygiene, sanitation, cleanliness, sanitary conditions : [명] 위생, 청결
+
+indicator, index, gauge, measure : [명] 지표, 척도
+
+indulgence, excess, extravagance, luxury : [명] 탐닉, 방종, 사치
+
+instability, volatility, precariousness, unsteadiness : [명] 불안정
+<=>
+stability, steadiness, constancy, balance : [명] 안정성, 균형
+
+institution, organization, establishment, agency : [명] 기관, 제도
+
+interconnectedness, interdependence, interrelatedness, connection : [명] 상호 연결성, 상호 의존
+
+interference, interruption, intrusion, meddling : [명] 간섭, 방해
+
+irony, paradox, contradiction, incongruity : [명] 아이러니, 역설
+
+justice, fairness, equity, righteousness : [명] 정의, 공정
+
+mechanism, apparatus, system, workings : [명] 기제, 작동 구조, 메커니즘
+
+mortality, death, fatality, loss of life : [명] 사망률, 죽음
+
+negotiation, bargaining, dialogue, discussion : [명] 협상, 교섭
+
+notion, concept, idea, thought : [명] 개념, 생각, 관념
+
+nourishment, nutrient, sustenance, nutrition : [명] 영양분, 영양소
+
+observation, scrutiny, inspection, surveillance : [명] 관찰, 감시
+
+opportunity cost, trade-off, sacrifice, loss : [명] 기회비용, 상충 관계
+
+oversight, supervision, monitoring, management : [명] 감독, 감시
+
+pandemic, plague, pestilence, epidemic : [명] 전세계적인 유행병, 전염병
+
+phenomenon, occurrence, event, happening : [명] 현상, 사건
+
+practice, custom, convention, tradition : [명] 관행, 관습, 전통
+
+preference, inclination, partiality, liking : [명] 선호, 경향
+
+principle, rule, doctrine, belief : [명] 원칙, 신념
+
+privilege, prerogative, advantage, benefit : [명] 특권, 혜택
+
+resilience, toughness, elasticity, adaptability : [명] 회복력, 탄력
+
+room, scope, leeway, margin : [명] 여지, 가능성
+
+settlement, agreement, resolution, compromise : [명] 합의, 해결, 타협
+
+significance, importance, consequence, weight : [명] 중요성, 의의
+
+sophistication, refinement, elegance, complexity : [명] 정교함, 세련됨
+
+spread, diffusion, proliferation, transmission : [명] 확산, 전파
+
+superiority, supremacy, predominance, excellence : [명] 우월성, 우수성
+
+survival, endurance, subsistence, persistence : [명] 생존, 살아남음
+
+uncertainty, doubt, ambiguity, unpredictability : [명] 불확실성, 의문
+<=>
+certainty, assurance, conviction, confidence : [명] 확실성, 확신
+
+variation, fluctuation, deviation, difference : [명] 변화, 변동, 차이
+
+vulnerability, susceptibility, weakness, fragility : [명] 취약성, 연약함
+
+worldview, ideology, philosophy, outlook : [명] 세계관, 가치관
+
+actively, vigorously, energetically, enthusiastically : [부] 적극적으로, 활발하게
+<=>
+passively, idly, sluggishly, inactively : [부] 수동적으로, 소극적으로
+
+adequately, sufficiently, satisfactorily, enough : [부] 적절히, 충분히
+<=>
+inadequately, insufficiently, poorly, scantily : [부] 불충분하게, 부적절하게
+
+alternatively, instead, otherwise, on the other hand : [부] 그 대신에, 다르게
+
+arguably, plausibly, conceivably, arguably speaking : [부] 주장하건대, 거의 틀림없이
+
+autonomously, independently, freely, on one's own : [부] 자율적으로, 독립적으로
+
+consciously, deliberately, intentionally, knowingly : [부] 의식적으로, 의도적으로
+<=>
+unconsciously, spontaneously, instinctively, automatically : [부] 무의식적으로, 저절로, 본능적으로
+
+crucially, critically, vitally, decisively : [부] 결정적으로, 매우 중요하게
+
+effectively, efficiently, productively, well : [부] 효과적으로, 효율적으로
+<=>
+ineffectively, inefficiently, fruitlessly, poorly : [부] 비효과적으로, 비효율적으로
+
+entirely, completely, totally, wholly : [부] 완전히, 전적으로
+<=>
+partially, partly, incompletely, slightly : [부] 부분적으로, 불완전하게
+
+eventually, ultimately, finally, in the long run : [부] 결국, 마침내, 장기적으로 보면
+
+excessively, overly, unduly, too much : [부] 과도하게, 지나치게
+<=>
+moderately, reasonably, mildly, slightly : [부] 적당하게, 약간
+
+fundamentally, essentially, inherently, basically : [부] 근본적으로, 본질적으로
+
+gradually, progressively, steadily, little by little : [부] 서서히, 점진적으로
+<=>
+rapidly, swiftly, suddenly, quickly : [부] 빠르게, 갑자기
+
+merely, solely, purely, exclusively : [부] 단지, 오로지, 순전히
+
+objectively, impartially, neutrally, fairly : [부] 객관적으로, 공정하게
+<=>
+subjectively, partially, unfairly, biasedly : [부] 주관적으로, 편파적으로
+
+sequentially, serially, consecutively, in turn : [부] 순차적으로, 연속적으로, 차례로
+<=>
+simultaneously, concurrently, in parallel, at once : [부] 동시에, 병행하여
+
+thereby, thus, consequently, as a result : [부] 그렇게 함으로써, 그 결과
+
+according to, based on, in accordance with, depending on : [전] ~에 따르면, ~에 기초하여
+
+despite, in spite of, notwithstanding, for all : [전] ~에도 불구하고
+
+and yet, nevertheless, nonetheless, however : [숙] 그런데도, 그렇지만
+
+to put it another way, in other words, namely, i.e. : [숙] 다시 말해서, 즉
+
+rather than, instead of, in place of, as opposed to : [숙] ~보다는, ~ 대신에
+
+
 [passage_E2_L3: 3과 본문]
 # 지문을 읽으며 그 속의 단어 뜻을 살펴보자.
 [[It appears that | it appears[seems] that ~]] viruses [[exist | exist]] [[solely | solely]] to bring [[suffering | suffering]] to [[humanity | humanity]].
